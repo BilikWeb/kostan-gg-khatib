@@ -1,0 +1,19 @@
+body {
+  min-height: 100vh;
+}
+
+.table-container {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  margin-top: 50px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
+
+input.form-control {
+  min-width: 120px;
+}
+        
+.btn-action {            
+  border-radius: 8px;
+}
